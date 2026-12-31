@@ -50,8 +50,8 @@ python main.py
 - 是否群聊必须 @：若是，提供 `FEISHU_BOT_OPEN_ID`
 - 可选：`ALLOWED_CHAT_IDS` / `ALLOWED_SENDER_OPEN_IDS`
 
-## 开源协作
+## 项目协作
 
 - 贡献流程见 [CONTRIBUTING.md](CONTRIBUTING.md)
 - 安全问题上报见 [SECURITY.md](SECURITY.md)
-- 协议见 [LICENSE](LICENSE)
+- 本项目的原创代码和文档采用 [MITNC 1.0](LICENSE)。
